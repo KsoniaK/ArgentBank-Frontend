@@ -77,7 +77,8 @@ function SignIn() {
             <input
               type="text"
               id="username"
-              value={email}
+              // value={email}
+              value={"steve@rogers.com"}
               onChange={(e) => setEmail(e.target.value)}
               required
             />
@@ -88,7 +89,8 @@ function SignIn() {
             <input
               type="password"
               id="password"
-              value={password}
+              // value={password}
+              value={"password456"}
               onChange={(e) => setPassword(e.target.value)}
               required
             />
